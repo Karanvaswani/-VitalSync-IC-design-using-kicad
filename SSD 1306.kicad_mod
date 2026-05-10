@@ -1,0 +1,228 @@
+(footprint "SSD 1306"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "41475c7f-6ffa-4292-8811-847b8677868f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "SSD 1306"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "155fdb8c-5744-42a9-a837-e2ff505987ed")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5cf6b062-6ee9-497b-bc78-0be79f315d8f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "94f7cc22-79aa-45e3-9768-175d41602508")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -15 -13)
+		(end 14 -13)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "9c4d3f31-5292-48ea-a7eb-2dbbf0c713c7")
+	)
+	(fp_line
+		(start -15 13)
+		(end -15 -13)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "a8986143-9aa0-4de0-85b0-078f3e5443ac")
+	)
+	(fp_line
+		(start 14 -13)
+		(end 14 13)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "19473283-155a-4125-9c64-f03684a37893")
+	)
+	(fp_line
+		(start 14 13)
+		(end -15 13)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "7394de6e-613e-436e-90c6-59c51585a8c5")
+	)
+	(fp_rect
+		(start -15 -13)
+		(end 14 13)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "c47bdcae-f6b6-43ab-b006-39f3a919050f")
+	)
+	(fp_text user "SDA"
+		(at 0.5 -7.5 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "56dfe809-502c-463b-8fc4-f2f031704dff")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "VCC"
+		(at -5 -7.5 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "9796ac09-aecc-495a-b640-57e1d39437db")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "GND"
+		(at -7.5 -7.5 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "cc729244-8cc5-4bde-bc49-94b1c375256c")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "SCL"
+		(at -2.5 -7.5 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "e316fae7-23c5-4a5c-a1d0-e00e939fc611")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.125)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -7.5 -10)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8345421a-bcf9-4c63-9d24-9e3755b7b3ec")
+	)
+	(pad "2" thru_hole circle
+		(at -5 -10)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c2df0420-534b-4749-a736-7003617db27b")
+	)
+	(pad "3" thru_hole circle
+		(at -2.5 -10)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3083ec41-9626-4812-86b2-258714d0f41c")
+	)
+	(pad "4" thru_hole circle
+		(at 0 -10)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "4937d5b2-e757-406a-9f07-199aae45e214")
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.SilkS")
+		(uuid "17c60e79-5940-498b-a426-e7602a4ce72c")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy -15 -13) (xy 14 -13) (xy 14 13) (xy -15 13)
+			)
+		)
+	)
+	(embedded_fonts no)
+)
